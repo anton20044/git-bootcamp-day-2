@@ -1,0 +1,17 @@
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+[user]
+	name = Anton Ekimov
+	email = email@yandex.ru
+[core]
+    editor = code --wait	
+[alias]
+    st = status
+    lg = log --oneline --graph --all
+	cm = commit
+
+[init]
+	defaultBranch = main
